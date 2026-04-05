@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Grao Digital</title>
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#0b1c1c">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="./assets/imgs/logo.png" alt=logo class="logo">
+        </div>
+    </header>
+    
+    <div class="hero-card">
+        <h1>Cadastro</h1>
+        <section class="card-1">
+        <h2>Dados Pessoais</h2>
+            <form class="container-2">           
+                <div class="form">
+                <label>Nome*</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                </div>
+                <div class="form">
+                <label>Email*</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu email">
+                </div>
+
+                <div class="form">
+                <label>Senha*</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha">
+                </div>
+
+                <div class="form">
+                <label>Confirmar Senha*</label>
+                <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="Confirme sua senha">
+            
+        </section>  
+
+            <section class="card-2">
+                <h2>Endereço</h2>
+                <button type="button" id="locateBtn" class="primary">
+                Usar minha localização
+                </button>
+                <p id="status"></p>
+                <div class="form">
+                <label>CEP*</label>
+                <input type="text" id="cep" name="cep" maxlength="9" placeholder="Buscar CEP">
+                </div>
+
+                <div class="form">
+                <label>Rua*</label>
+                <input type="text" id="rua" name="rua" >
+                </div>
+
+                <div class="form">
+                <label>Bairro*</label>
+                <input type="text" id="bairro" name="bairro">
+                </div>
+
+                <div class="form">
+                <label>Cidade*</label>
+                <input type="text" id="cidade" name="cidade">
+                </div>
+
+                <div class="form">
+                <label>Estado*</label>
+                <input type="text" id="estado" name="estado">
+                </div>
+            </section>
+            <button type="submit" id= "botao-cadastrar" class="botao-cadastrar">Cadastrar</button>
+            
+        </form>
+    </div>
+
+<script src="./script_.js"></script>
+</body>
+</html>

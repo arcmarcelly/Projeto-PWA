@@ -1,0 +1,173 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Urbanist', sans-serif;
+    background: linear-gradient(135deg, #0b1c1c, #102a2a);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.logo img {
+    height: 30px;
+    display: flex;
+}
+
+/* CARD PRINCIPAL */
+.hero-card {
+    width: 100%;
+    max-width: 900px;
+    margin-top: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TÍTULO */
+.hero-card h1 {
+    margin-bottom: 24px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* CARDS */
+.card-1,
+.card-2 {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* TÍTULOS */
+.card-1 h2,
+.card-2 h2 {
+    margin-bottom: 16px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* FORM */
+.container-2 {
+    width: 100%;
+}
+
+
+/* CAMPOS */
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* LABEL */
+.form label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+}
+
+/* INPUT */
+.form input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color: #fff;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form input::placeholder {
+    color: rgba(255,255,255,0.5);
+}
+
+.form input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 2px rgba(74,144,226,0.3);
+}
+
+/* BOTÃO LOCALIZAÇÃO */
+.primary {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: none;
+    border-radius: 33px;
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.primary:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+/* BOTÃO CADASTRAR */
+.botao-cadastrar {
+    width: 100%;
+    padding: 12px; /* igual ao botão de localização */
+    margin-top: 10px;
+    border: none;
+    border-radius: 33px; /* mesmo padrão do outro botão */
+    background: linear-gradient(135deg, #28a745, #218838);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-cadastrar:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+/* FORM CENTRALIZADO */
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .card-2 .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-card {
+        padding: 16px;
+    }
+}
